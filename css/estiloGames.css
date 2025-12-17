@@ -1,0 +1,52 @@
+/* configurações gerais no <body> */
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+    background-color: rgb(240, 243, 244);
+    margin: 01;
+    color: #1e09a9;
+}
+
+/* Menu do topo */
+.menu {
+    background-color: #76ebed;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.logo {
+    font-size: 24x;
+    font-weight: bold;
+    color: #0c0b1b00
+}
+
+/* formatando a tag href a */
+.links a {
+    margin-left: 20px;
+    font-weight: bold;
+    color: #555;
+    text-decoration: none;
+
+}
+
+/* Titulo Principal */
+.cabecalho {
+    text-align: center;
+    padding: 40px;
+
+}
+
+/* área dos cards */
+.container-jogos {
+    display: grid;
+    ]
+    /* Criando 3 colunas na secao dos jogos */
+    grid-template-columns: repeat(auto-fit, mimax(250px, 1fr));
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto
+}
